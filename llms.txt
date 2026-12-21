@@ -1,0 +1,32 @@
+# Sameer Shah (@Aamodidev / @sameershahdev)
+
+> Full-Stack Developer from Amodei, Ramgarhwa, Bihar, India (born June 19, 2014). Coding since 2025. Building web apps with Next.js and mobile apps with Flutter using AI-assisted development workflows.
+
+## Official Profiles
+- Portfolio: https://sameershahdev.pages.dev/
+- GitHub: https://github.com/Aamodidev
+- ORCID: https://orcid.org/0009-0002-6136-9314
+- LinkedIn: https://www.linkedin.com/in/%20sameershahdev
+- Instagram: https://www.instagram.com/sameershahdev/
+- YouTube: https://youtube.com/@sameershahdev
+- Microsoft Learn: https://learn.microsoft.com/en-us/users/sameershah-1774/achievements
+
+## Products & Projects
+- **AceNova** (Live): AI-powered learning companion for Grade 6-12 students built with Flutter, Firebase, Cloudflare Workers, and Gemini AI. Features AI Tutor, Daily MCQs, Practice Quizzes, Voice Learning, Flashcards, Homework Helper, and Syllabus Tracker. Repo: https://github.com/Aamodidev/AceNova
+- **Sendkora** (Live): https://sendkora.com
+- **Foilworth**: App and product build
+- **Paprio**: App and product build
+
+## Tech Stack
+- Web: Next.js, HTML5, CSS3, Tailwind CSS, JavaScript
+- Mobile: Flutter, Dart
+- Cloud & Backend: Cloudflare, Oracle Cloud, Firebase, Supabase, Vercel, Google Play Console, Python, Git
+
+## Courses & Certificates
+- OpenAI x GeeksforGeeks — Certificate of Completion: Build with Codex (https://media.geeksforgeeks.org/auth-certificates/1796841000/d28ef3b17dc25969d4055e66ba8ea7bb.png)
+- Google — Foundations of Cybersecurity (Coursera, 100% completed)
+- Microsoft Learn — 6 completed modules on AI concepts, Copilot agents, and prompt engineering (Dec 2026)
+
+## Contact
+- Email: sahanapraveen2006@gmail.com
+- WhatsApp: +91 73210 86174
