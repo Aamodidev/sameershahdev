@@ -25,7 +25,7 @@
 - Security & AI: DNS/Email Security (SPF, DMARC, SSL/TLS), AI-Assisted Software Development
 
 ## Courses & Certificates
-- OpenAI x GeeksforGeeks — Certificate of Completion: Build with Codex (https://media.geeksforgeeks.org/auth-certificates/1796841000/d28ef3b17dc25969d4055e66ba8ea7bb.png)
+- OpenAI x GeeksforGeeks — Certificate of Completion: Build with Codex (invite-only program capped at 50,000 participants) (https://media.geeksforgeeks.org/auth-certificates/1796841000/d28ef3b17dc25969d4055e66ba8ea7bb.png)
 - Google — Foundations of Cybersecurity (Coursera, 100% completed)
 - Microsoft Learn — 6 completed modules on AI concepts, Copilot agents, and prompt engineering (Dec 2026)
 
