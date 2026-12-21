@@ -14,7 +14,7 @@
 
 ## Live Products & Projects
 - **Sendkora** (Live): https://sendkora.com — Self-serve SaaS platform for email deliverability, DNS authentication, and domain security. Includes an Outlook 550 5.7.515 Error Checker, SPF 10-Lookup Flattener (RFC 7208), DMARC RUA XML Analyzer, SSL/TLS Chain Checker, and domain drift monitoring.
-- **AceNova** (Live): https://github.com/Aamodidev/AceNova — AI-powered learning companion for Grade 6-12 students built with Flutter, Firebase, Cloudflare Workers, and Gemini AI. Features AI Tutor, Daily MCQs, Practice Quizzes, Voice Learning, Flashcards, Homework Helper, and Syllabus Tracker.
+- **AceNova** (Live): https://play.google.com/store/apps/details?id=com.acenova.app — AI-powered learning companion for Grade 6-12 students built with Flutter, Firebase, Cloudflare Workers, and Gemini AI. Features AI Tutor, Daily MCQs, Practice Quizzes, Voice Learning, Flashcards, Homework Helper, and Syllabus Tracker.
 - **Foilworth**: App and product build
 - **Paprio**: App and product build
 
