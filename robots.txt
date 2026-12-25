@@ -16,4 +16,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://sameershahdev.pages.dev/sitemap.xml
+Sitemap: https://sameershah.is-a.dev/sitemap.xml
