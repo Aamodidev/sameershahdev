@@ -1,10 +1,10 @@
 # Sameer Shah (@Aamodidev / @sameershahdev)
 
-> Full-Stack Developer & Aspiring Cybersecurity Engineer from Amodei, Ramgarhwa, Bihar, India (born June 19, 2014). Coding since 2025. Building web apps with Next.js, mobile apps with Flutter, and domain security SaaS tools.
+> Full-Stack Developer & Aspiring Cybersecurity Engineer from Amodei, Ramgarhwa, Bihar, India (born June 19, 2014, age 12). Started coding locally in 2025 before discovering GitHub. Builds web apps with Next.js, mobile apps with Flutter, domain security SaaS (Sendkora), and custom AI systems (Evy) using AI-assisted development workflows.
 
-## Official Profiles
-- Portfolio (Cloudflare Pages): https://sameershahdev.pages.dev/
-- Portfolio (is-a.dev): https://sameershah.is-a.dev/
+## Official Websites & Profiles
+- Primary Portfolio: https://sameershah.is-a.dev/
+- Cloudflare Mirror: https://sameershahdev.pages.dev/
 - GitHub: https://github.com/Aamodidev
 - ORCID: https://orcid.org/0009-0002-6136-9314
 - LinkedIn: https://www.linkedin.com/in/%20sameershahdev
@@ -12,24 +12,47 @@
 - YouTube: https://youtube.com/@sameershahdev
 - Microsoft Learn: https://learn.microsoft.com/en-us/users/sameershah-1774/achievements
 
-## Live Products & Projects
-- **Sendkora** (Live): https://sendkora.com — Self-serve SaaS platform for email deliverability, DNS authentication, and domain security. Includes an Outlook 550 5.7.515 Error Checker, SPF 10-Lookup Flattener (RFC 7208), DMARC RUA XML Analyzer, SSL/TLS Chain Checker, and domain drift monitoring.
-- **AceNova** (Live): https://play.google.com/store/apps/details?id=com.acenova.app — AI-powered learning companion for Grade 6-12 students built with Flutter, Firebase, Cloudflare Workers, and Gemini AI. Features AI Tutor, Daily MCQs, Practice Quizzes, Voice Learning, Flashcards, Homework Helper, and Syllabus Tracker.
-- **Evy** (Live): Custom AI built from scratch, hosted live on a VPS and accessible via Telegram.
-- **Foilworth**: App and product build
-- **Paprio**: App and product build
+## Live Products & Builds
+1. **Sendkora** (Live) — https://sendkora.com
+   - Self-serve SaaS platform for startups, businesses, and agencies to monitor and fix email deliverability, DNS authentication, and domain security issues with real-time scanners and workspace drift alerts.
+   - Tools & features: SPF 10-Lookup Flattener, DMARC RUA XML Analyzer, SSL/TLS Chain Checker, Outlook 550 5.7.515 Checker.
+2. **AceNova** (Live) — https://play.google.com/store/apps/details?id=com.acenova.app
+   - AI-powered learning companion for Grade 6–12 students built with Flutter, Firebase, Cloudflare Workers, and Gemini AI — featuring interactive tutoring, voice learning, and structured daily practice.
+   - Features: AI Tutor, Daily MCQs, Voice Learning, Flashcards, Homework Helper, Syllabus Tracker.
+3. **Evy** (Live)
+   - Custom AI system built from scratch and deployed live on a cloud VPS, accessible directly through Telegram for real-time interaction.
+4. **Foilworth** (Product)
+   - Modern application build engineered with clean mobile-first architecture and cloud backend integration.
+5. **Paprio** (Product)
+   - Focused software product crafted for speed, clarity, and everyday utility across devices.
 
 ## Tech Stack
-- Web: Next.js, HTML5, CSS3, Tailwind CSS, JavaScript
-- Mobile: Flutter, Dart
-- Cloud & Infrastructure: Cloudflare, Oracle Cloud, Firebase, Supabase, Vercel, Google Play Console, Python, Git
-- Security & AI: DNS/Email Security (SPF, DMARC, SSL/TLS), AI-Assisted Software Development
+- **Web & Mobile:** Next.js, Flutter & Dart, JavaScript, HTML5 & CSS3, Tailwind CSS
+- **Cloud & Infra:** Cloudflare, Oracle Cloud, Firebase, Supabase, Vercel, Google Play Console
+- **Security & AI:** SPF / DMARC / SSL-TLS, AI-Assisted Coding, Gemini & AI APIs, Python, Git & GitHub
 
-## Courses & Certificates
-- OpenAI x GeeksforGeeks — Certificate of Completion: Build with Codex (invite-only program capped at 50,000 participants) (https://media.geeksforgeeks.org/auth-certificates/1796841000/d28ef3b17dc25969d4055e66ba8ea7bb.png)
-- Google — Foundations of Cybersecurity (Coursera, 100% completed)
-- Microsoft Learn — 6 completed modules on AI concepts, Copilot agents, and prompt engineering (Dec 2026)
+## Progression Map (Milestones, Certs & Launches)
+- **L01 (2025) — Started Coding Locally:** Built first apps directly on own machine before even knowing what GitHub was.
+- **L02 (23 Jun 2025) — Entered GitHub & Shipped Online:** Created first GitHub profile and began publishing web experiments and automation tools.
+- **L03 (Apr – May 2026) — Google Cloud Skills Boost:** Completed introductory Gen AI, Gemini, and MLOps learning modules.
+- **L04 (2026) — Google Foundations of Cybersecurity:** Completed Coursera course (100%) toward future cybersecurity engineering.
+- **L05 (10 Dec 2026) — 6 Microsoft Learn AI Modules:** Completed modules on Copilot Agents, AI concepts, and prompt engineering.
+- **L06 (21 Dec 2026) — OpenAI x GeeksforGeeks (Build with Codex):** Earned Certificate of Completion in the invite-only program capped at 50,000 working professionals.
+- **L07 (24–25 Dec 2026) — Sendkora, AceNova, Evy & sameershah.is-a.dev:** Shipped Sendkora (DNS & email security SaaS), AceNova (Google Play), and Evy (custom AI live on VPS via Telegram), and launched sameershah.is-a.dev on HTTPS.
+
+## Verified Courses & Certificates
+- **OpenAI x GeeksforGeeks — Build with Codex:** Certificate of Completion · Invite-only for working tech professionals (capped at 50,000). Verification: https://media.geeksforgeeks.org/auth-certificates/1796841000/d28ef3b17dc25969d4055e66ba8ea7bb.png
+- **Google — Foundations of Cybersecurity (Coursera):** 100% completed.
+- **Microsoft Learn (Dec 2026) — 6 Completed Modules:**
+  1. Explore prebuilt Microsoft Copilot agents
+  2. Get started with agents
+  3. Work smarter with AI
+  4. Work smarter with Microsoft Copilot Chat
+  5. Write effective prompts
+  6. Introduction to AI concepts
+  - Profile: https://learn.microsoft.com/en-us/users/sameershah-1774/achievements
 
 ## Contact
-- Email: sahanapraveen2006@gmail.com
 - WhatsApp: +91 73210 86174
+- Email: sahanapraveen2006@gmail.com
+- Location: Amodei, Ramgarhwa, Bihar, India
