@@ -16,6 +16,8 @@
 1. **Sendkora** (Live) — https://sendkora.com
    - Self-serve SaaS platform for startups, businesses, and agencies to monitor and fix email deliverability, DNS authentication, and domain security issues with real-time scanners and workspace drift alerts.
    - Tools & features: SPF 10-Lookup Flattener, DMARC RUA XML Analyzer, SSL/TLS Chain Checker, Outlook 550 5.7.515 Checker.
+2. **SendKora Insta** (Live, launched Dec 30, 2026) — https://insta.sendkora.com
+   - Instagram DM automation for creators: turn a keyword on an Instagram reel into a personal reply and deliver a guide, product, or link (keyword triggers, reel auto DM, link delivery, follow check).
 2. **AceNova** (Live) — https://play.google.com/store/apps/details?id=com.acenova.app
    - AI-powered learning companion for Grade 6–12 students built with Flutter, Firebase, Cloudflare Workers, and Gemini AI — featuring interactive tutoring, voice learning, and structured daily practice.
    - Features: AI Tutor, Daily MCQs, Voice Learning, Flashcards, Homework Helper, Syllabus Tracker.
@@ -39,6 +41,7 @@
 - **L05 (10 Dec 2026) — 6 Microsoft Learn AI Modules:** Completed modules on Copilot Agents, AI concepts, and prompt engineering.
 - **L06 (21 Dec 2026) — OpenAI x GeeksforGeeks (Build with Codex):** Earned Certificate of Completion in the invite-only program capped at 50,000 working professionals.
 - **L07 (24–25 Dec 2026) — Sendkora, AceNova, Evy & sameershah.is-a.dev:** Shipped Sendkora (DNS & email security SaaS), AceNova (Google Play), and Evy (custom AI live on VPS via Telegram), and launched sameershah.is-a.dev on HTTPS.
+- **L08 (30 Dec 2026) — Launched insta.sendkora.com:** Shipped SendKora Insta — Instagram DM automation for creators to turn reel comments and keywords into personal replies and link delivery.
 
 ## Verified Courses & Certificates
 - **OpenAI x GeeksforGeeks — Build with Codex:** Certificate of Completion · Invite-only for working tech professionals (capped at 50,000). Verification: https://media.geeksforgeeks.org/auth-certificates/1796841000/d28ef3b17dc25969d4055e66ba8ea7bb.png
